@@ -1,0 +1,68 @@
+@charset "UTF-8";
+
+/* mainvisual */
+.mainvisual img{
+    width: 100%;
+    height: auto;
+    display: block;
+    overflow: hidden;
+}
+
+/* title */
+.inner{
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.intro{
+    padding: 60px 0;
+    text-align: center;
+    background-color: #fff;
+}
+
+.intro-title{
+    font-size: 32px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.intro-text{
+    line-height: 1.8;
+}
+
+/* recipe */
+.recipe-list {
+    display: flex;
+    padding: 0;
+    margin: 0;
+}
+
+.recipe-item img{
+    width: 100%;
+    display: block;
+}
+
+/* footer */
+.footer{
+    background-color: #f7f7f7;
+    padding: 40px 0;
+}
+
+.footer-nav{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.footer-nav a{
+    color: #666;
+    text-decoration: none;
+}
+
+.footer-copy{
+    text-align: center;
+    font-size: 14px;
+    color: #999;
+}
